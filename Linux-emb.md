@@ -12,7 +12,7 @@ Vi oprettede et Linux Raspberry Pi-image på et SD-kort og installerede det på 
 
 ### Resten af ugen
 
-Vi fik en python kode til en binear ur, og vores opgaver var til implementere det, så det vil virker med vores Rapsberry Pi og gennem føre disse opgaver:
+Vi fik en Python-kode til et binært ur, og vores opgave var at implementere det, så det ville virke med vores Raspberry Pi, og derefter gennemføre disse opgaver.
 
 * User interface
   * Man skal kunne vælge mellem lodret/vandret visning OG 12/24 timer,
