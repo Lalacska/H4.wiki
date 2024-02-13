@@ -1,5 +1,3 @@
-Her kommer alle ting fra Linux/emb.
-
 ### 1. dag
 
 Vi aktiverede WSL på vores Windows-computer, og efter det installerede vi Linux Ubuntu fra Microsoft Store. 
