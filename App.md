@@ -1,4 +1,9 @@
-Her kommer alle ting fra App
+# Om forløb
+Vores app-forløb var opdelt i to uger og to fag, App 1 og App 2. 
+Målet med undervisningen var, at vi skulle lære at bruge Android Studio til at programmere apps til Android.
+
+I den første uge lærte vi grundlæggende om Android Studio, hvordan vi skulle lave activities og layouts. 
+I de første 2-3 dage fulgte vi og programmerede sammen med vores lærer, og derefter brugte vi en Pokémon API til at lave et Pokémon Battle-spil, som vi selv programmerede.
 
 
 # Pokemon Battle
