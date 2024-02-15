@@ -5,12 +5,12 @@ Målet med undervisningen var, at vi skulle lære at bruge Android Studio til at
 I den første uge lærte vi grundlæggende om Android Studio, hvordan vi skulle lave activities og layouts. 
 I de første 2-3 dage fulgte vi og programmerede sammen med vores lærer, og derefter brugte vi en Pokémon API til at lave et Pokémon Battle-spil, som vi selv programmerede.
 
-
-# Pokemon Battle
+## Programs
+### # Pokemon Battle
 [Pokemon Battle](https://github.com/Lalacska/Pokemon)
 
-# Custom Adapter
+### # Custom Adapter
 [CustomAdapter](https://github.com/Lalacska/Custom_adapter_android_studio)
 
-# ToDO List
+### # ToDO List
 [ToDo List](https://github.com/Lalacska/ToDo_list_Android_Studio)
