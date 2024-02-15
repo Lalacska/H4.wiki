@@ -6,8 +6,6 @@ Målet med undervisningen var, at vi skulle lære at bruge Android Studio til at
 I den første uge lærte vi grundlæggende om Android Studio, hvordan vi skulle lave activities og layouts. 
 I de første 2-3 dage fulgte vi og programmerede sammen med vores lærer, og derefter brugte vi en Pokémon API til at lave et Pokémon Battle-spil, som vi selv programmerede.
 
-***
-
 ## 2. uge
 I den anden uge lærte vi mere avancerede ting som: Menuer, Grafik, Sensorer, Sprog, Orientation / Layout, Responsive resolution, Custom Adapter og Persistent data. På den første dag fulgte vi og programmerede sammen med vores lærer, den anden dag blev vi opdelt i grupper af to og fik tildelt et emne, som vi skulle undersøge og lave en præsentation om. Alex og jeg fik emnet Custom Adapter, og vi fulgte lærematerialet for at lave en lille præsentation, hvor vi også prøvede nogle nye ting med ikoner.
 
